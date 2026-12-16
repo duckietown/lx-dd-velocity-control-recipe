@@ -1,0 +1,7 @@
+# colcon build system
+colcon-common-extensions==0.3.0
+osrf-pycommon==2.0.2
+
+# notebook dependencies
+# The bundled Jupyter renderer supports the ipywidgets 7 widget protocol.
+ipywidgets<8

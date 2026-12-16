@@ -1,0 +1,7 @@
+name: "lx-dd-velocity-control-recipe"
+maintainer:
+    name: "Duckietown"
+    email: "info@duckietown.com"
+description: "Recipe for the DD24 Velocity Control Learning Experience (ROS2 Jazzy)"
+version: 0.0.0
+icon: cube
